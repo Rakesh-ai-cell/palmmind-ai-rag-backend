@@ -23,5 +23,6 @@ palmmind-ai-rag-backend/
 │   └── main.py         # FastAPI application entrypoint
 ├── .env.example        # Environment variable template
 ├── .gitignore          # Git ignore rules
+├── Palmmind Ai.png     # Swagger UI preview screenshot
 ├── requirements.txt    # Python dependencies
 └── sample_role.txt     # Sample role context/data
