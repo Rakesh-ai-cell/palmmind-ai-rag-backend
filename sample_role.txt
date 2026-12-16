@@ -1,0 +1,1 @@
+﻿Palm Mind Technology is hiring an AI/ML Intern. Candidates should know Python, FastAPI, RAG, and LLM APIs.
